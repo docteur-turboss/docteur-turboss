@@ -32,7 +32,7 @@ The goal hasn't moved since day one. Everything in [trading-model](https://githu
 
 ### Reach me
 
-[Discord](https://discord.com/users/489453467639742465) · [Twitch](https://www.twitch.tv/horusturboss) · [Gists](https://gist.github.com/docteur-turboss) · [Questions in this repo's issues](https://github.com/docteur-turboss/docteur-turboss/issues) · [Buy me a coffee](https://coff.ee/Horus.Turboss)
+[Discord](https://discord.com/users/489453467639742465) · [Twitch](https://www.twitch.tv/horusturboss) · [Gists](https://gist.github.com/docteur-turboss) · [Questions in this repo's issues](https://github.com/docteur-turboss/docteur-turboss/issues) · [Buy me a coffee](https://buymeacoffee.com/horus.turboss)
 
 <picture>
 	<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/docteur-turboss/docteur-turboss/output/pacman-contribution-graph-dark.svg">
